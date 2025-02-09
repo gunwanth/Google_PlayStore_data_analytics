@@ -2,6 +2,8 @@ import dash
 from dash import dcc, html
 import plotly.graph_objs as go
 
+import utils.transport
+import utils.session
 app = dash.Dash(__name__)
 
 grouped_data = {
